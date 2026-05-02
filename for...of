@@ -1,0 +1,17 @@
+const precos = [100, 250, 80, 320];
+
+let total = 0; // Armazena o total dos preços
+
+// Percorre os valores do array diretamente
+for (let preco of precos) {
+
+  // 'preco' já é o valor do array (não é índice!)
+  console.log(preco);
+  // Exibe cada preço
+
+  total += preco;
+  // Soma o preço ao total
+}
+
+// Exibe o total final
+console.log("Total:", total);
