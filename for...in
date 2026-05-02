@@ -1,1 +1,39 @@
+const notas = {
+  matematica: 8,
+  portugues: 6,
+  historia: 7,
+  geografia: 5
+}; // Objeto com pares chave-valor: disciplina (chave) e nota (valor)
 
+let soma = 0; // Variável para acumular a soma de todas as notas
+let quantidade = 0; // Variável para contar quantas disciplinas existem
+
+// Laço for...in percorre todas as chaves do objeto 'notas'
+for (let disciplina in notas) {
+
+  // 'disciplina' representa cada chave do objeto (ex: "matematica", "portugues", etc.)
+  
+  console.log(disciplina + ": " + notas[disciplina]);
+  // Exibe a disciplina e sua nota
+  // notas[disciplina] acessa o valor correspondente à chave atual
+
+  soma += notas[disciplina];
+  // Soma a nota atual à variável 'soma'
+  // Ex: soma = soma + notas[disciplina]
+
+  quantidade++;
+  // Incrementa o contador de disciplinas em 1 a cada repetição
+}
+
+// Calcula a média dividindo a soma das notas pela quantidade de disciplinas
+let media = soma / quantidade;
+
+console.log("Média:", media);
+// Exibe o valor da média no console
+
+// Verifica se o aluno foi aprovado ou reprovado
+if (media >= 7) {
+  console.log("Aprovado"); // Se a média for maior ou igual a 7
+} else {
+  console.log("Reprovado"); // Se a média for menor que 7
+}
